@@ -21,8 +21,4 @@
 - Autentikasi OAuth 2.0 dan JWT, kontrol akses berbasis scope dan peran.
 - REST dan GraphQL untuk dokter, jadwal, dan reservasi.
 - Enkripsi AES-256-GCM untuk keluhan dan catatan medis.
-<<<<<<< HEAD
 - Notifikasi konfirmasi, pengingat H-1, dan pembatalan.
-=======
-- Notifikasi konfirmasi, pengingat H-1, dan pembatalan lewat antrean pesan.
->>>>>>> 9816fbda00f8323c9574b62a6a8ab12ef44cbd94
